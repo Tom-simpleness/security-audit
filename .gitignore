@@ -1,0 +1,7 @@
+# Security reports (generated, may contain sensitive data)
+.security/
+*.json
+
+# OS
+.DS_Store
+Thumbs.db
